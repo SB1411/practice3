@@ -1,0 +1,41 @@
+.change{
+            color:green;
+            background-color:yellow; 
+            font-size:50px;
+            font-family:'Courier New', Courier, monospace;
+            font-weight:bolder;
+
+
+        }
+        h1{
+            color:pink;
+        }
+        #head-block{
+            color:pink;
+            text-decoration :overline;
+            text-transform:lowercase;
+            text-overflow:clip;
+            text-decoration-thickness:5px;
+            text-decoration-style:dotted
+        }
+        #change{
+            font-family:Georgia;
+            font-weight:bolder;
+            font-size:40px;
+            font-style:inherit; 
+            padding-left:80px;
+            align
+        }
+        #tosee{
+            font-family:'Courier New', Courier, monospace;
+            font-size:20px;
+            font-style:italic;
+        }
+        @media screen and (max-width:600px)
+                 body{
+                    background-color : lightblue;
+                 }
+
+        
+
+            
